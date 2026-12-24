@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ORION OS 12</string>
+    <string name="notif_listener_desc">Allows ORION OS 12 Notification Center to display real Android notifications when enabled.</string>
+</resources>

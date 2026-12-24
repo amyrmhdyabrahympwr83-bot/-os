@@ -1,0 +1,6 @@
+{
+  "name": "ORION OS 12",
+  "description": "A Windows 12-inspired mobile desktop operating environment for Android with multi-window management, virtual desktops, 12 built-in apps, real mouse/keyboard support, and external display detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
